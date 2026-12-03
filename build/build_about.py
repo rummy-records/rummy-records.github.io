@@ -42,9 +42,6 @@ doc = f"""<!DOCTYPE html>
     大阪大学 音楽制作サークル ラムレーズンのメンバーにより<br>
     2015年1月に設立された<br>
     ダンスミュージックを中心とする電子音楽専門ネットレーベル。</p>
-    <p>クラブカルチャーに馴染みのないリスナーにも聞きやすく<br>
-    トラックメイカーにとって新しい発見のある<br>
-    コアでキャッチーな楽曲を発信する。</p>
     <h2>MEMBER</h2>
     <ul>
       <li><a href="https://x.com/nennen2010">Nennen</a> <span class="role">(Organizer)</span></li>
