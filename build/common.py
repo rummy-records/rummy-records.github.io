@@ -90,4 +90,6 @@ def head_meta(title, desc, path, image="img/icon.png"):
         f'<meta property="og:image" content="{img}">\n'
         f'<meta property="og:description" content="{esc(desc)}">\n'
         '<meta name="twitter:card" content="summary_large_image">\n'
+        "<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+        "data-cf-beacon='{\"token\": \"d77dabbafa5744eb806c9fbecad616e4\"}'></script>\n"
     )
